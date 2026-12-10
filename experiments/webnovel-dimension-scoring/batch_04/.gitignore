@@ -1,0 +1,5 @@
+pool.json
+manifest.json
+candidate_sources.private.json
+generated/
+results/

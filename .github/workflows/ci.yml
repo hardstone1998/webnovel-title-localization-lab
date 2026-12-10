@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install package and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Lint with ruff
+        run: ruff check app tests
+
+      - name: Run core offline tests
+        run: |
+          pytest -q \
+            tests/test_api.py \
+            tests/test_contracts_and_generation.py \
+            tests/test_integration.py \
+            tests/test_scoring_and_ranking.py \
+            tests/test_settings.py \
+            tests/test_sft_training.py \
+            tests/test_single_title.py \
+            tests/test_grpo_reward.py
+
+      - name: Smoke test deterministic CLI
+        run: |
+          title-localization \
+            --input data/examples/sample_title_case.json \
+            --config configs/title_selection.default.json \
+            --output-dir runs/ci-smoke \
+            --adapter deterministic

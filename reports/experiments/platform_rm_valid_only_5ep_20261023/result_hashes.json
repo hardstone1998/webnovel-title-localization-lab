@@ -1,0 +1,20 @@
+{
+  "train_after.jsonl": "0a817a01a90847d34499852ccd0457da158b3c7131eeb8511401f69be37a17c3",
+  "dev_swapped.jsonl": "c233822d7f2ad72ca2fc4883fda6d2ce34adc0641bf2d57672c3afcc0742a265",
+  "dev_after.jsonl": "7736d8755b4f9a3d336563faa3be24d03bf7cb9aa8205c8bb2e806cd30bbf05b",
+  "dev_before.jsonl": "87db0c2c2fdac41bc595f1806176d0a280b384e1bec3813602e6fd5fc8611918",
+  "train.log": "2908ea897be752fe1b86af48bc688cb5d5751e3c6821f1cb835a7403dc144dff",
+  "epoch_history.jsonl": "85bd0dd416ebfe0b7beb64a20ffaf3171c655bcaca4b41b0a71349844e0e0a3b",
+  "metrics.json": "883af1b2ee0f689c413da0b8fa9d57f8ee790f1afd722cadfd8848b2de5e2e02",
+  "training_script.py": "ee75485f0bf7f88d3cb265a4aa9d899db78e18ad0b7bd1dc53a65c1e625bf943",
+  "parameter_update_check.json": "dc7b52e3361d5050ffae2ff3020d307310a937be61ed286b3dd95e5da5f2c9ff",
+  "training_trace.jsonl": "4e67930c740adf5d11587487ef223520d9d64341bf602c6279dcc9fd24825c17",
+  "adapter/README.md": "dfbfca5bb43fb22a0dc237a223e5e46ccedf64fb9c503bf8af09a811eeb71f2e",
+  "adapter/adapter_model.safetensors": "a350edbbf6b556a96e3345a70540eaef7a796a615d1aeddffb320663ef92bb07",
+  "adapter/adapter_config.json": "0c9472e2913f73eb5d4bd04abed45af6e6a112da8e9731980573c7483c9d7f6a",
+  "checkpoints/epoch-02/dev.jsonl": "18a091ad2a19253f8f187901b49f8e9855f845f97d8567d9c00a9b1b22988c8a",
+  "checkpoints/epoch-01/dev.jsonl": "8d3bea91a4e5ac7a4c8143be974e00afe536395f75df6c94b4db1821c99a85f6",
+  "checkpoints/epoch-03/dev.jsonl": "6772aa8a6c2cbc2239cdd5061838e41c9f7ca93515152b42575534c4dd7c859a",
+  "checkpoints/epoch-05/dev.jsonl": "7736d8755b4f9a3d336563faa3be24d03bf7cb9aa8205c8bb2e806cd30bbf05b",
+  "checkpoints/epoch-04/dev.jsonl": "04c911bae176bfd6ee5dae588f476fe887c5789b477272492d65f111265f4455"
+}

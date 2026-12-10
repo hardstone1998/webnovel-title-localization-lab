@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>小说名人工评估 · Title Lab</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="brand-mark">T</span><div><strong>小说名人工评估</strong><small>Title Localization Lab</small></div></div>
+  <div class="batch-pill" id="batch-label">正在载入批次…</div>
+  <div class="top-actions"><label class="reviewer-label">标注员<input id="reviewer" maxlength="80" aria-label="标注员名称"></label><button id="switch-reviewer">切换</button><button id="export-csv">导出 CSV</button><button id="export-jsonl">JSONL</button></div>
+</header>
+<div class="prefill-banner">DeepSeek 预标注已填入分数、理由和证据。直接修改需要调整的内容，核对无误后点击「确认此候选」。</div>
+<div id="notice" role="alert" hidden></div>
+<main class="workspace">
+  <aside class="queue-panel">
+    <div class="queue-head"><h2>作品队列</h2><span id="work-count"></span></div>
+    <label class="search"><span>搜索作品</span><input id="search" placeholder="中文名或作品 ID"></label>
+    <label class="filter-label">进度筛选<select id="filter"><option value="all">全部作品</option><option value="pending">尚未复核</option><option value="active">复核中</option><option value="done">全部已确认</option></select></label>
+    <div class="overall-progress"><div><span>人工已确认维度</span><strong id="dimension-count">载入中…</strong></div><progress id="progress" max="1" value="0"></progress><small id="submission-count">载入中…</small></div>
+    <nav id="work-list" aria-label="作品队列"></nav>
+    <div class="queue-foot"><span class="status-dot"></span>进度自动保存到本机</div>
+  </aside>
+  <section class="reading-panel">
+    <div class="work-position"><span id="work-position"></span><div><button id="prev-work" aria-label="上一部作品">← 上一部</button><button id="next-work" aria-label="下一部作品">下一部 →</button></div></div>
+    <div class="work-heading"><div class="eyebrow">当前作品</div><h1 id="source-title">正在载入…</h1><div class="work-meta"><span id="genre"></span><span id="target-platform"></span></div></div>
+    <details class="synopsis" open><summary>故事简介 <span id="synopsis-language"></span></summary><p id="synopsis"></p></details>
+    <div class="candidate-heading"><div><h2>英文候选</h2><p id="candidate-guidance">选择候选，在右侧独立评分。</p></div><span id="candidate-count"></span></div>
+    <div class="dimension-navigation"><label>当前评估<select id="dimension" aria-label="当前评估维度"></select></label><div><button id="prev-dimension" aria-label="上一维度">←</button><button id="next-dimension" aria-label="下一维度">→</button></div></div>
+    <div id="candidate-list" aria-label="英文候选列表"></div>
+    <div class="reading-note">按当前维度从高分到低分排列，改分后即时更新。无法判断和未评分排在最后；同分保留原顺序。</div>
+  </section>
+  <aside class="editor-panel">
+    <div class="editor-top"><span class="eyebrow">人工评估</span><span id="save-status" role="status" aria-live="polite">尚未修改</span></div>
+    <h2 id="selected-title">请选择候选</h2>
+    <div class="validity-control"><label for="validity">有效性判断</label><select id="validity"><option value="">尚未判断</option><option value="valid">有效 · 与语境相容</option><option value="invalid">无效 · 明确冲突或语言损坏</option><option value="uncertain">不确定 · 核心承诺无法确认</option></select><label class="field-label" for="validity-evidence">判断依据<textarea id="validity-evidence" rows="2" placeholder="引用简介事实或标题中的具体问题"></textarea></label></div>
+    <section class="score-editor"><div class="score-heading"><h3 id="dimension-title"></h3><span id="dimension-position"></span></div><p id="dimension-question"></p><div id="score-buttons" class="score-buttons" aria-label="分数选择"></div><div class="score-alternatives"><button id="unjudgeable">无法判断</button><button id="clear-score">清除此维度</button></div><p id="score-description" aria-live="polite"></p>
+      <label class="field-label" for="rationale"><span id="rationale-label">评分理由</span><textarea id="rationale" rows="2" placeholder="具体说明本维度的优点或问题"></textarea></label>
+      <label class="field-label" for="evidence">证据<textarea id="evidence" rows="2" placeholder="标题词语、简介原句或参照依据"></textarea></label>
+      <label class="confidence-label">置信度<select id="confidence"><option value="">请选择</option><option value="high">高 · 依据明确</option><option value="medium">中 · 有一定解读空间</option><option value="low">低 · 需要复核</option></select></label>
+    </section>
+    <details class="rubric-panel" open><summary>本维度评分锚点</summary><div id="anchors"></div><p id="boundary"></p><a href="/api/rubric" target="_blank" rel="noopener">查看完整人工评分细则 ↗</a></details>
+    <section class="model-panel"><div class="model-panel-head"><div><h3>模型预标注参考</h3><p id="model-exposure-note">模型结果已预填，可直接修改。</p></div><button id="reveal-model">查看参考</button></div><div id="model-reference" hidden></div></section>
+    <label class="field-label general-notes" for="notes">候选备注<textarea id="notes" rows="2" placeholder="需要后续复核的问题（可选）"></textarea></label>
+    <div class="editor-footer"><span id="candidate-completeness"></span><div><button id="save-now">保存草稿</button><button class="primary" id="submit">确认此候选</button></div><button id="next-unfinished" class="text-button">前往下一个未确认候选 →</button></div>
+  </aside>
+</main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript>请启用 JavaScript 使用人工标注工作台。</noscript>
+</body></html>

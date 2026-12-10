@@ -1,0 +1,3 @@
+# Preserve the exact file bytes used by the input manifest and output audit.
+pool.json -text
+results/scores.csv -text

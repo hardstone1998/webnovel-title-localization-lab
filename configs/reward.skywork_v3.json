@@ -1,0 +1,9 @@
+{
+  "base_url": "http://127.0.0.1:8765",
+  "model_id": "skywork-4b-pairwise-v3-20261204",
+  "timeout_seconds": 60,
+  "weight_version": "rm-weights-v2",
+  "min_fidelity_percentile": 20,
+  "weight_total": 225,
+  "weights": {"F": 45, "GM": 50, "A": 50, "N": 30, "C1": 20, "D1": 20, "C2": 10, "D2": 0}
+}

@@ -1,0 +1,5 @@
+{
+  "lora_B_tensors": 72,
+  "nonzero_lora_B_tensors": 72,
+  "reload_max_abs_error": 0.0
+}

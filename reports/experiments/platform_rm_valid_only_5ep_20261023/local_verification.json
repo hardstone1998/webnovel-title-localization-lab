@@ -1,0 +1,14 @@
+{
+  "files_verified": 18,
+  "epochs": 5,
+  "optimizer_steps": 110,
+  "train_pairs": 169,
+  "dev_pairs": 43,
+  "all_pair_sides_provisionally_valid": true,
+  "dataset_hashes_match": true,
+  "code_hash_match": true,
+  "original_baseline_scores_identical": true,
+  "decision_changes_vs_previous_epoch05": 0,
+  "reload_max_abs_error": 0.0,
+  "archive_sha256": "f3d1b420492a8b70b738d2086b9dfd79a35aa99f9577094dab2e6e6751ae17ad"
+}

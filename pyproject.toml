@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "webnovel-title-localization-lab"
+version = "0.1.0"
+description = "A lightweight lab for web-novel title localization and preference ranking."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "hardstone1998" }
+]
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+]
+
+[project.scripts]
+title-localization = "app.cli:main"
+
+[project.optional-dependencies]
+dev = [
+  "jsonschema>=4.23.0",
+  "pytest>=8.0.0",
+  "ruff>=0.5.0",
+  "httpx>=0.28.0",
+  "beautifulsoup4>=4.15.0",
+]
+matching = [
+  "rapidfuzz>=3.0.0",
+  "zhconv>=1.4.3",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["app", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp .pytest-tmp -p no:cacheprovider"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]

@@ -1,0 +1,1188 @@
+{
+  "summary": {
+    "all": {
+      "n": 42,
+      "available": 33,
+      "4": {
+        "current": {
+          "hit": 31,
+          "two": 22,
+          "titles": 68
+        },
+        "RRF": {
+          "hit": 32,
+          "two": 25,
+          "titles": 79
+        },
+        "original": {
+          "hit": 30,
+          "two": 24,
+          "titles": 74
+        },
+        "equal": {
+          "hit": 32,
+          "two": 27,
+          "titles": 80
+        },
+        "random_expected_works": 23.722002635046113
+      },
+      "8": {
+        "current": {
+          "hit": 32,
+          "two": 27,
+          "titles": 119
+        },
+        "RRF": {
+          "hit": 33,
+          "two": 28,
+          "titles": 132
+        },
+        "original": {
+          "hit": 32,
+          "two": 28,
+          "titles": 134
+        },
+        "equal": {
+          "hit": 32,
+          "two": 29,
+          "titles": 133
+        },
+        "random_expected_works": 28.85127217796487
+      }
+    },
+    "dev": {
+      "n": 18,
+      "available": 15,
+      "4": {
+        "current": {
+          "hit": 13,
+          "two": 10,
+          "titles": 30
+        },
+        "RRF": {
+          "hit": 15,
+          "two": 11,
+          "titles": 35
+        },
+        "original": {
+          "hit": 13,
+          "two": 11,
+          "titles": 33
+        },
+        "equal": {
+          "hit": 14,
+          "two": 11,
+          "titles": 34
+        },
+        "random_expected_works": 10.043572369659326
+      },
+      "8": {
+        "current": {
+          "hit": 14,
+          "two": 11,
+          "titles": 49
+        },
+        "RRF": {
+          "hit": 15,
+          "two": 11,
+          "titles": 52
+        },
+        "original": {
+          "hit": 14,
+          "two": 11,
+          "titles": 53
+        },
+        "equal": {
+          "hit": 14,
+          "two": 12,
+          "titles": 55
+        },
+        "random_expected_works": 12.292125726235296
+      }
+    },
+    "validation": {
+      "n": 24,
+      "available": 18,
+      "4": {
+        "current": {
+          "hit": 18,
+          "two": 12,
+          "titles": 38
+        },
+        "RRF": {
+          "hit": 17,
+          "two": 14,
+          "titles": 44
+        },
+        "original": {
+          "hit": 17,
+          "two": 13,
+          "titles": 41
+        },
+        "equal": {
+          "hit": 18,
+          "two": 16,
+          "titles": 46
+        },
+        "random_expected_works": 13.678430265386787
+      },
+      "8": {
+        "current": {
+          "hit": 18,
+          "two": 16,
+          "titles": 70
+        },
+        "RRF": {
+          "hit": 18,
+          "two": 17,
+          "titles": 80
+        },
+        "original": {
+          "hit": 18,
+          "two": 17,
+          "titles": 81
+        },
+        "equal": {
+          "hit": 18,
+          "two": 17,
+          "titles": 78
+        },
+        "random_expected_works": 16.55914645172957
+      }
+    },
+    "Llama": {
+      "n": 14,
+      "available": 6,
+      "4": {
+        "current": {
+          "hit": 6,
+          "two": 4,
+          "titles": 11
+        },
+        "RRF": {
+          "hit": 6,
+          "two": 3,
+          "titles": 12
+        },
+        "original": {
+          "hit": 6,
+          "two": 4,
+          "titles": 12
+        },
+        "equal": {
+          "hit": 6,
+          "two": 4,
+          "titles": 13
+        },
+        "random_expected_works": 2.8021833239224545
+      },
+      "8": {
+        "current": {
+          "hit": 6,
+          "two": 4,
+          "titles": 17
+        },
+        "RRF": {
+          "hit": 6,
+          "two": 4,
+          "titles": 15
+        },
+        "original": {
+          "hit": 6,
+          "two": 4,
+          "titles": 17
+        },
+        "equal": {
+          "hit": 6,
+          "two": 4,
+          "titles": 16
+        },
+        "random_expected_works": 4.1261586112844695
+      }
+    },
+    "Qwen": {
+      "n": 14,
+      "available": 13,
+      "4": {
+        "current": {
+          "hit": 11,
+          "two": 7,
+          "titles": 23
+        },
+        "RRF": {
+          "hit": 12,
+          "two": 9,
+          "titles": 27
+        },
+        "original": {
+          "hit": 10,
+          "two": 7,
+          "titles": 23
+        },
+        "equal": {
+          "hit": 12,
+          "two": 9,
+          "titles": 27
+        },
+        "random_expected_works": 7.69245247506117
+      },
+      "8": {
+        "current": {
+          "hit": 12,
+          "two": 9,
+          "titles": 38
+        },
+        "RRF": {
+          "hit": 13,
+          "two": 10,
+          "titles": 42
+        },
+        "original": {
+          "hit": 12,
+          "two": 10,
+          "titles": 41
+        },
+        "equal": {
+          "hit": 12,
+          "two": 11,
+          "titles": 42
+        },
+        "random_expected_works": 10.750721646400741
+      }
+    },
+    "sol": {
+      "n": 14,
+      "available": 14,
+      "4": {
+        "current": {
+          "hit": 14,
+          "two": 11,
+          "titles": 34
+        },
+        "RRF": {
+          "hit": 14,
+          "two": 13,
+          "titles": 40
+        },
+        "original": {
+          "hit": 14,
+          "two": 13,
+          "titles": 39
+        },
+        "equal": {
+          "hit": 14,
+          "two": 14,
+          "titles": 40
+        },
+        "random_expected_works": 13.227366836062489
+      },
+      "8": {
+        "current": {
+          "hit": 14,
+          "two": 14,
+          "titles": 64
+        },
+        "RRF": {
+          "hit": 14,
+          "two": 14,
+          "titles": 75
+        },
+        "original": {
+          "hit": 14,
+          "two": 14,
+          "titles": 76
+        },
+        "equal": {
+          "hit": 14,
+          "two": 14,
+          "titles": 75
+        },
+        "random_expected_works": 13.974391920279658
+      }
+    }
+  },
+  "works": [
+    {
+      "work_id": "qidian:1033958781",
+      "title_zh": "高武大明：穿成朝廷鹰犬",
+      "split": "dev",
+      "model": "Llama",
+      "available": 3,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 2,
+          "equal": 3,
+          "RRF": 3
+        },
+        "8": {
+          "original": 3,
+          "current": 2,
+          "equal": 3,
+          "RRF": 3
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1036328589",
+      "title_zh": "盛唐挽歌",
+      "split": "dev",
+      "model": "Llama",
+      "available": 7,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 2,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 3,
+          "current": 4,
+          "equal": 3,
+          "RRF": 2
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1040155462",
+      "title_zh": "聊天群：我的北斗神拳不会输！",
+      "split": "dev",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1044165836",
+      "title_zh": "这个明星正得发邪",
+      "split": "dev",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1044561688",
+      "title_zh": "现代历史课，被皇帝们旁听了",
+      "split": "dev",
+      "model": "Llama",
+      "available": 1,
+      "counts": {
+        "4": {
+          "original": 1,
+          "current": 1,
+          "equal": 1,
+          "RRF": 1
+        },
+        "8": {
+          "original": 1,
+          "current": 1,
+          "equal": 1,
+          "RRF": 1
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1051041696",
+      "title_zh": "华娱2014，我加载了天赋助理",
+      "split": "dev",
+      "model": "Llama",
+      "available": 1,
+      "counts": {
+        "4": {
+          "original": 1,
+          "current": 1,
+          "equal": 1,
+          "RRF": 1
+        },
+        "8": {
+          "original": 1,
+          "current": 1,
+          "equal": 1,
+          "RRF": 1
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1012206755",
+      "title_zh": "开海",
+      "split": "dev",
+      "model": "Qwen",
+      "available": 5,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 3,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 4,
+          "current": 5,
+          "equal": 4,
+          "RRF": 3
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1040602828",
+      "title_zh": "LOL：什么叫自爆型打野啊？",
+      "split": "dev",
+      "model": "Qwen",
+      "available": 1,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 1
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 1
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1042016222",
+      "title_zh": "开局被追杀，我获得第一快剑",
+      "split": "dev",
+      "model": "Qwen",
+      "available": 4,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 1,
+          "RRF": 1
+        },
+        "8": {
+          "original": 1,
+          "current": 1,
+          "equal": 3,
+          "RRF": 1
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1044230781",
+      "title_zh": "诡秘：第四纪元的时空穿越者",
+      "split": "dev",
+      "model": "Qwen",
+      "available": 9,
+      "counts": {
+        "4": {
+          "original": 4,
+          "current": 3,
+          "equal": 4,
+          "RRF": 4
+        },
+        "8": {
+          "original": 6,
+          "current": 5,
+          "equal": 5,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1045012187",
+      "title_zh": "华娱：从浪子到好莱坞大导",
+      "split": "dev",
+      "model": "Qwen",
+      "available": 5,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 3,
+          "equal": 3,
+          "RRF": 2
+        },
+        "8": {
+          "original": 4,
+          "current": 5,
+          "equal": 4,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1046462058",
+      "title_zh": "大宋神探录：展昭传奇",
+      "split": "dev",
+      "model": "Qwen",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1013303799",
+      "title_zh": "湖光山色",
+      "split": "dev",
+      "model": "sol",
+      "available": 9,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 2,
+          "equal": 4,
+          "RRF": 3
+        },
+        "8": {
+          "original": 5,
+          "current": 4,
+          "equal": 5,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1036506632",
+      "title_zh": "华娱拯救意难平",
+      "split": "dev",
+      "model": "sol",
+      "available": 12,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 3,
+          "equal": 3,
+          "RRF": 3
+        },
+        "8": {
+          "original": 5,
+          "current": 4,
+          "equal": 6,
+          "RRF": 5
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1038744620",
+      "title_zh": "大唐天将军",
+      "split": "dev",
+      "model": "sol",
+      "available": 12,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 2,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 4,
+          "current": 4,
+          "equal": 4,
+          "RRF": 5
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1040803513",
+      "title_zh": "季汉楚歌",
+      "split": "dev",
+      "model": "sol",
+      "available": 12,
+      "counts": {
+        "4": {
+          "original": 4,
+          "current": 3,
+          "equal": 3,
+          "RRF": 4
+        },
+        "8": {
+          "original": 6,
+          "current": 5,
+          "equal": 6,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1043968937",
+      "title_zh": "华娱从考北电开始",
+      "split": "dev",
+      "model": "sol",
+      "available": 11,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 1,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 4,
+          "current": 2,
+          "equal": 4,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:2513823",
+      "title_zh": "新世界1620",
+      "split": "dev",
+      "model": "sol",
+      "available": 14,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 4,
+          "equal": 3,
+          "RRF": 4
+        },
+        "8": {
+          "original": 6,
+          "current": 6,
+          "equal": 6,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1033576176",
+      "title_zh": "这个锦衣卫明明超强却过分划水",
+      "split": "validation",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1039687134",
+      "title_zh": "死后，被退圈偶像挖了出来",
+      "split": "validation",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1046377355",
+      "title_zh": "剑刻鲸舟",
+      "split": "validation",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1047525978",
+      "title_zh": "华娱98：从带飞歌坛天后开始",
+      "split": "validation",
+      "model": "Llama",
+      "available": 4,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 2,
+          "equal": 2,
+          "RRF": 1
+        },
+        "8": {
+          "original": 3,
+          "current": 3,
+          "equal": 2,
+          "RRF": 2
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1049612746",
+      "title_zh": "华娱：装备系经纪人",
+      "split": "validation",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1049698980",
+      "title_zh": "艺术家从监狱开始",
+      "split": "validation",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1050048586",
+      "title_zh": "东京：我的末代棋圣女友",
+      "split": "validation",
+      "model": "Llama",
+      "available": 0,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        },
+        "8": {
+          "original": 0,
+          "current": 0,
+          "equal": 0,
+          "RRF": 0
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1050991473",
+      "title_zh": "神秘学打工日志",
+      "split": "validation",
+      "model": "Llama",
+      "available": 6,
+      "counts": {
+        "4": {
+          "original": 4,
+          "current": 3,
+          "equal": 4,
+          "RRF": 4
+        },
+        "8": {
+          "original": 6,
+          "current": 6,
+          "equal": 6,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1033579816",
+      "title_zh": "大学毕业，被青梅竹马拉去当声优",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 4,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 2,
+          "equal": 3,
+          "RRF": 2
+        },
+        "8": {
+          "original": 4,
+          "current": 4,
+          "equal": 3,
+          "RRF": 3
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1035776910",
+      "title_zh": "我在聊天群模拟长生路",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 6,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 3,
+          "equal": 2,
+          "RRF": 3
+        },
+        "8": {
+          "original": 5,
+          "current": 5,
+          "equal": 5,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1036112190",
+      "title_zh": "我在修真界苟道长生",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 6,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 3,
+          "equal": 3,
+          "RRF": 4
+        },
+        "8": {
+          "original": 4,
+          "current": 3,
+          "equal": 4,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1038546964",
+      "title_zh": "娱乐圈的吃瓜影帝",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 6,
+      "counts": {
+        "4": {
+          "original": 1,
+          "current": 1,
+          "equal": 1,
+          "RRF": 2
+        },
+        "8": {
+          "original": 2,
+          "current": 2,
+          "equal": 3,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1039389790",
+      "title_zh": "从婴儿开始的人生赢家",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 3,
+      "counts": {
+        "4": {
+          "original": 1,
+          "current": 1,
+          "equal": 2,
+          "RRF": 1
+        },
+        "8": {
+          "original": 2,
+          "current": 1,
+          "equal": 2,
+          "RRF": 2
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1040933247",
+      "title_zh": "我被她们恋爱模拟了？",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 5,
+      "counts": {
+        "4": {
+          "original": 1,
+          "current": 1,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 3,
+          "current": 2,
+          "equal": 3,
+          "RRF": 3
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1042335195",
+      "title_zh": "你一个德鲁伊跑去修仙？",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 7,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 2,
+          "equal": 3,
+          "RRF": 3
+        },
+        "8": {
+          "original": 5,
+          "current": 4,
+          "equal": 5,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1043537541",
+      "title_zh": "我以扭曲恋爱拯救病态少女",
+      "split": "validation",
+      "model": "Qwen",
+      "available": 2,
+      "counts": {
+        "4": {
+          "original": 0,
+          "current": 1,
+          "equal": 1,
+          "RRF": 0
+        },
+        "8": {
+          "original": 1,
+          "current": 1,
+          "equal": 1,
+          "RRF": 1
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1005782309",
+      "title_zh": "灯下炽之七州卦事",
+      "split": "validation",
+      "model": "sol",
+      "available": 14,
+      "counts": {
+        "4": {
+          "original": 4,
+          "current": 4,
+          "equal": 4,
+          "RRF": 4
+        },
+        "8": {
+          "original": 8,
+          "current": 7,
+          "equal": 8,
+          "RRF": 8
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1035320886",
+      "title_zh": "我真是军艺校草，不许笑！",
+      "split": "validation",
+      "model": "sol",
+      "available": 12,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 2,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 4,
+          "current": 4,
+          "equal": 3,
+          "RRF": 5
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1037927850",
+      "title_zh": "天灾第十年跟我去种田",
+      "split": "validation",
+      "model": "sol",
+      "available": 13,
+      "counts": {
+        "4": {
+          "original": 4,
+          "current": 3,
+          "equal": 4,
+          "RRF": 4
+        },
+        "8": {
+          "original": 7,
+          "current": 6,
+          "equal": 7,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1045336742",
+      "title_zh": "光影绘心",
+      "split": "validation",
+      "model": "sol",
+      "available": 13,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 1,
+          "equal": 2,
+          "RRF": 1
+        },
+        "8": {
+          "original": 4,
+          "current": 3,
+          "equal": 5,
+          "RRF": 5
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1047281575",
+      "title_zh": "雾都狩魔笔记",
+      "split": "validation",
+      "model": "sol",
+      "available": 12,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 3,
+          "equal": 3,
+          "RRF": 3
+        },
+        "8": {
+          "original": 7,
+          "current": 6,
+          "equal": 7,
+          "RRF": 5
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1048808116",
+      "title_zh": "我在关西玩吹奏",
+      "split": "validation",
+      "model": "sol",
+      "available": 9,
+      "counts": {
+        "4": {
+          "original": 3,
+          "current": 3,
+          "equal": 3,
+          "RRF": 3
+        },
+        "8": {
+          "original": 7,
+          "current": 6,
+          "equal": 6,
+          "RRF": 6
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1050425401",
+      "title_zh": "香江影帝，从片场升级装备开始！",
+      "split": "validation",
+      "model": "sol",
+      "available": 11,
+      "counts": {
+        "4": {
+          "original": 1,
+          "current": 1,
+          "equal": 2,
+          "RRF": 2
+        },
+        "8": {
+          "original": 3,
+          "current": 2,
+          "equal": 3,
+          "RRF": 4
+        }
+      }
+    },
+    {
+      "work_id": "qidian:1051169083",
+      "title_zh": "沙下有音",
+      "split": "validation",
+      "model": "sol",
+      "available": 12,
+      "counts": {
+        "4": {
+          "original": 2,
+          "current": 2,
+          "equal": 3,
+          "RRF": 3
+        },
+        "8": {
+          "original": 6,
+          "current": 5,
+          "equal": 5,
+          "RRF": 6
+        }
+      }
+    }
+  ]
+}

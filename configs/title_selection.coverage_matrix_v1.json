@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "generation": {
+    "max_attempts": 3,
+    "prompt_versions": {
+      "source_title": "source-title-v4-coverage-matrix",
+      "synopsis": "synopsis-v4-coverage-matrix",
+      "market_localized": "market-localized-v4-coverage-matrix"
+    },
+    "parameters": {"temperature": 0.7},
+    "target_locale": "en-US",
+    "target_market": "English-language web fiction",
+    "strategy_counts": {
+      "source_title": 6,
+      "synopsis": 3,
+      "market_localized": 3
+    },
+    "coverage_slots": {
+      "source_title": [
+        "short_canonical_translation",
+        "article_or_morphology_variant",
+        "natural_english_reordering",
+        "part_of_speech_or_word_order_variant",
+        "core_term_genre_expression",
+        "controlled_market_localization"
+      ],
+      "synopsis": [
+        "stable_premise",
+        "core_mechanism_or_relationship",
+        "supported_complete_expression"
+      ],
+      "market_localized": [
+        "anchor_preserving_market_title",
+        "anchor_preserving_alternative",
+        "controlled_market_exploration"
+      ]
+    }
+  },
+  "scoring": {
+    "max_attempts": 2,
+    "rubric_version": "title-rubric-v1",
+    "weight_version": "default-weights-v1",
+    "prompt_version": "eight-dimension-score-v2",
+    "permutation_seed": 20260729,
+    "weights": {
+      "semantic_fidelity": 20,
+      "natural_english": 15,
+      "genre_tone_fit": 10,
+      "target_market_fit": 10,
+      "reader_appeal": 15,
+      "memorability_distinctiveness": 10,
+      "clarity_concision": 10,
+      "integrity_safety": 10
+    },
+    "dimension_guidance": {
+      "semantic_fidelity": "Whether the title accurately reflects source-supported meaning and premise.",
+      "natural_english": "Whether the English title is natural and fluent.",
+      "genre_tone_fit": "Whether the title conveys the source genre and tone.",
+      "target_market_fit": "Whether the title suits the configured English-language market.",
+      "reader_appeal": "Whether the title has a clear, supported reader hook.",
+      "memorability_distinctiveness": "Whether the title is memorable and distinctive.",
+      "clarity_concision": "Whether the title is clear, concise, and functional as a title.",
+      "integrity_safety": "Whether the title avoids unsupported claims, spoilers, and misleading framing."
+    },
+    "tie_break_order": ["authoritative_total", "semantic_fidelity", "integrity_safety", "natural_english", "candidate_id"]
+  },
+  "provider": {
+    "model": "${LLM_MODEL:-gpt-4.1-mini}",
+    "base_url": "${LLM_BASE_URL:-https://api.openai.com/v1}",
+    "api_key_env": "LLM_API_KEY",
+    "timeout_seconds": "${LLM_TIMEOUT_SECONDS:-60}",
+    "max_tokens": "${LLM_MAX_TOKENS:-16000}"
+  }
+}

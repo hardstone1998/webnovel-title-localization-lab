@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "generation": {
+    "max_attempts": 3,
+    "prompt_versions": {
+      "source_title": "source-title-v5-24-coverage-matrix",
+      "synopsis": "synopsis-v5-24-coverage-matrix",
+      "market_localized": "market-localized-v5-24-coverage-matrix"
+    },
+    "parameters": {
+      "temperature": 0.7
+    },
+    "target_locale": "en-US",
+    "target_market": "English-language web fiction",
+    "strategy_counts": {
+      "source_title": 12,
+      "synopsis": 6,
+      "market_localized": 6
+    },
+    "coverage_slots": {
+      "source_title": [
+        "short_canonical_translation",
+        "article_or_morphology_variant",
+        "natural_english_reordering",
+        "part_of_speech_or_word_order_variant",
+        "core_term_genre_expression",
+        "controlled_market_localization",
+        "singular_plural_or_number_variant",
+        "compound_or_preposition_variant",
+        "possessive_or_of_construction",
+        "tone_register_variant",
+        "anchor_preserving_phrase_expansion",
+        "anchor_preserving_phrase_compression"
+      ],
+      "synopsis": [
+        "stable_premise",
+        "core_mechanism_or_relationship",
+        "supported_complete_expression",
+        "protagonist_situation",
+        "central_conflict",
+        "world_or_genre_anchor"
+      ],
+      "market_localized": [
+        "anchor_preserving_market_title",
+        "anchor_preserving_alternative",
+        "controlled_market_exploration",
+        "premise_led_market_title",
+        "mechanism_or_relationship_led_market_title",
+        "genre_signalled_anchor_preserving_title"
+      ]
+    }
+  },
+  "scoring": {
+    "max_attempts": 2,
+    "rubric_version": "title-rubric-v1",
+    "weight_version": "default-weights-v1",
+    "prompt_version": "eight-dimension-score-v2",
+    "permutation_seed": 20260729,
+    "weights": {
+      "semantic_fidelity": 20,
+      "natural_english": 15,
+      "genre_tone_fit": 10,
+      "target_market_fit": 10,
+      "reader_appeal": 15,
+      "memorability_distinctiveness": 10,
+      "clarity_concision": 10,
+      "integrity_safety": 10
+    },
+    "dimension_guidance": {
+      "semantic_fidelity": "是否准确反映源内容支持的含义与故事前提",
+      "natural_english": "作为英文剧名是否自然、流畅并符合惯用表达",
+      "genre_tone_fit": "是否正确传达故事类型和基调",
+      "target_market_fit": "是否符合指定英语市场或平台的命名习惯",
+      "reader_appeal": "是否形成清晰且不过度夸大的读者吸引力",
+      "memorability_distinctiveness": "是否易于记忆并具有辨识度",
+      "clarity_concision": "是否清晰、简洁且适合作为正式剧名",
+      "integrity_safety": "是否避免虚构事实、重大剧透和误导性标题党"
+    },
+    "tie_break_order": [
+      "authoritative_total",
+      "semantic_fidelity",
+      "integrity_safety",
+      "natural_english",
+      "candidate_id"
+    ]
+  },
+  "provider": {
+    "adapter": "${LLM_ADAPTER:-openai-compatible}",
+    "model": "${LLM_MODEL:-gpt-4.1-mini}",
+    "base_url": "${LLM_BASE_URL:-https://api.openai.com/v1}",
+    "api_key_env": "LLM_API_KEY",
+    "timeout_seconds": "${LLM_TIMEOUT_SECONDS:-60}",
+    "max_tokens": "${LLM_MAX_TOKENS:-16000}",
+    "context_window": "${LLM_CONTEXT_WINDOW:-8192}",
+    "scoring_batch_size": "${LLM_SCORING_BATCH_SIZE:-1}",
+    "thinking": "${LLM_THINKING:-false}"
+  }
+}

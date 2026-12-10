@@ -1,0 +1,47 @@
+{
+  "experiment": "platform_rm_weak_trial_20261023",
+  "label_rule": "official > generated; both provisionally valid",
+  "rubric_version": null,
+  "uses_codex_trial_preferences": false,
+  "seed": 20261023,
+  "limitation": "Source discrimination and provisional-validity bias; dev is weak-label development only. Entity/series review incomplete.",
+  "splits": {
+    "train": {
+      "pairs": 169,
+      "works": 33,
+      "platform_pairs": {
+        "tapread": 76,
+        "webnovel": 93
+      },
+      "platform_works": {
+        "webnovel": 18,
+        "tapread": 15
+      }
+    },
+    "dev": {
+      "pairs": 43,
+      "works": 8,
+      "platform_pairs": {
+        "tapread": 23,
+        "webnovel": 20
+      },
+      "platform_works": {
+        "tapread": 4,
+        "webnovel": 4
+      }
+    }
+  },
+  "excluded_works": 79,
+  "input_hashes": {
+    "data/processed/reward/platform_rm_pilot_20261022/works.jsonl": "390b831a5d56eaec9003eac3c4b910c7ea9f05316fd796f1a86cb6de2ab4217d",
+    "data/processed/reward/platform_rm_pilot_20261022/review_prep/candidates.jsonl": "dc45e8f8e8da45a9f0ea99438b405ab5e387378e1cab86aee2045a663ad8615c",
+    "data/processed/reward/platform_rm_pilot_20261022/validity_assist/results/model_validity_review.csv": "40c62a8d0d94702bc0d270e0e4d9fe3f235e4d8d0d46227ac5ffd97aab893616"
+  },
+  "output_hashes": {
+    "dev.jsonl": "e0504d37046ce63b2f66ccecc93d2bca239881953936d3991072f5e8dde0fff0",
+    "dev.metadata.jsonl": "375073255506203beb1ad8b7413d5c60d0f1798d726d306a2a2667a8e7a3a839",
+    "excluded_works.jsonl": "a2565cbd235faa6c55f079d174b43ecb19439c96d6430ffee9b1db3638649666",
+    "train.jsonl": "d781bf7b49df1e898e523f62e265d4f3b339fd2176eea2ede63bfc8c29bc4372",
+    "train.metadata.jsonl": "ca35a43b9ebf299b5feda58eaad66f3b79b2729769ecc7726401ee40ffca34f6"
+  }
+}

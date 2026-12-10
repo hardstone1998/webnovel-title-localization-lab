@@ -1,0 +1,20 @@
+{
+  "status": "environment_only_pending_rubric_and_labels",
+  "base_model": "Skywork/Skywork-Reward-V2-Qwen3-4B",
+  "task": "conditional_platform_title_style_reward",
+  "platforms": ["webnovel", "tapread"],
+  "rubric_version": null,
+  "quantization": "bitsandbytes_nf4_double_quant",
+  "compute_dtype": "bfloat16",
+  "lora": {"task_type": "SEQ_CLS", "r": 8, "lora_alpha": 16, "target_modules": ["q_proj", "v_proj"], "modules_to_save": ["score"]},
+  "max_length": 768,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 16,
+  "gradient_checkpointing": true,
+  "use_cache": false,
+  "learning_rate": 0.00002,
+  "num_train_epochs": 1,
+  "loss": "Bradley-Terry",
+  "sampling": "balance_platforms_then_work_groups",
+  "note": "Draft for later training implementation. No supervised preference pairs have been released."
+}

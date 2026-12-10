@@ -1,0 +1,17 @@
+[Unit]
+Description=Skywork 4B Pairwise reward API
+
+[Service]
+Type=simple
+WorkingDirectory=%h/title-lab-deploy/skywork-rm-api
+Environment=PYTHONPATH=%h/title-lab-deploy/skywork-rm-api/deps
+Environment=SKYWORK=%h/title-lab-deploy/rm-skywork4b-20261022/model
+Environment=SKYWORK_PAIR_ADAPTER=%h/title-lab-deploy/v3-rm-20261204/pair/adapter
+Environment=HF_HUB_OFFLINE=1
+Environment=TOKENIZERS_PARALLELISM=false
+ExecStart=%h/title-lab-deploy/rm-skywork4b-20261022/.venv/bin/python -m uvicorn app.llm.rm_server:app --host 127.0.0.1 --port 8765
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

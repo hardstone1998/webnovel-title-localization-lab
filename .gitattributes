@@ -1,0 +1,7 @@
+# Preserve the exact training source bytes recorded in experiment SHA256 metadata.
+/scripts/train_skywork4b_weak_trial.py text eol=lf
+/scripts/prepare_platform_rm_weak_trial.py text eol=lf
+/reports/experiments/platform_rm_valid_only_5ep_20261023/*.json text eol=lf
+/reports/experiments/platform_rm_valid_only_5ep_20261023/*.jsonl text eol=lf
+/experiments/webnovel-dimension-scoring/split_v3.py -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/training/v3_run.sh text eol=lf

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "run_id": "platform_rm_valid_only_5ep_20261023",
+  "status": "completed_and_verified",
+  "recorded_at": "2026-10-23",
+  "base_model": {
+    "repo_id": "Skywork/Skywork-Reward-V2-Qwen3-4B",
+    "revision": "fd958fef475f323f4e6b195930e3dd918485c668"
+  },
+  "training_config": {
+    "seed": 20261023,
+    "epochs": 5,
+    "lr": 2e-05,
+    "gradient_accumulation": 8,
+    "max_length": 768,
+    "rank": 8,
+    "warmup_steps": 3,
+    "lr_schedule": "constant_after_warmup",
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "microbatch_pairs": 1,
+    "label_source": "official > generated; both provisionally valid",
+    "rubric_version": null,
+    "centering_coefficient": 0.01,
+    "confidence_weighting": "platform/work inverse frequency multiplied by metadata sample_weight; no renormalization"
+  },
+  "lora": {
+    "r": 8,
+    "alpha": 16,
+    "dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "modules_to_save": [
+      "score"
+    ]
+  },
+  "dataset_directory": "data/processed/reward/platform_rm_weak_trial_20261023",
+  "dataset_manifest": "dataset_manifest.json",
+  "training_source": "scripts/train_skywork4b_weak_trial.py",
+  "training_source_sha256": "ee75485f0bf7f88d3cb265a4aa9d899db78e18ad0b7bd1dc53a65c1e625bf943",
+  "server_root": "~/title-lab-deploy/rm-skywork4b-20261022",
+  "server_run_directory": "runs/valid-only-v1-5ep-20261023",
+  "server_source": "valid-only-5ep-20261023/train_skywork4b_valid_only.py",
+  "local_artifact_directory": "artifacts/platform_rm_valid_only_5ep_20261023",
+  "weights_storage": "external_to_git",
+  "adapter_sha256": {
+    "README.md": "dfbfca5bb43fb22a0dc237a223e5e46ccedf64fb9c503bf8af09a811eeb71f2e",
+    "adapter_model.safetensors": "a350edbbf6b556a96e3345a70540eaef7a796a615d1aeddffb320663ef92bb07",
+    "adapter_config.json": "0c9472e2913f73eb5d4bd04abed45af6e6a112da8e9731980573c7483c9d7f6a"
+  },
+  "archive_sha256": "f3d1b420492a8b70b738d2086b9dfd79a35aa99f9577094dab2e6e6751ae17ad",
+  "reproduction_command": "HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 .venv/bin/python valid-only-5ep-20261023/train_skywork4b_valid_only.py --model-dir model --data-dir weak-trial-20261023/data --output-dir runs/valid-only-v1-5ep-repeat --epochs 5 --microbatch-pairs 1",
+  "validation": {
+    "epochs": 5,
+    "optimizer_steps": 110,
+    "train_pairs": 169,
+    "dev_pairs": 43,
+    "dev_agreement": 0.8372093023255814,
+    "dev_platform_agreement": {
+      "tapread": 0.7391304347826086,
+      "webnovel": 0.95
+    },
+    "reload_max_abs_error": 0.0
+  },
+  "limitation": "Weak official-over-generated labels on the same development set, not independent human platform-style accuracy. Raw datasets remain excluded by existing repository policy."
+}
